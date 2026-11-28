@@ -3,7 +3,6 @@ from app.utils import raw_total_pay, calculate_discount, calculate_price, check_
 
 def create_app():
     app = Flask(__name__)
-    app.secret_key = 'examen'
 
     @app.route('/')
     def index():
