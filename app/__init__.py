@@ -43,15 +43,15 @@ def create_app():
                         'type': 'warning_msn',
                         'msn': 'Advertencia, la edad debe ser un valor positivo' 
                     }
-                elif quantity_cans < 0:
+                elif quantity_cans <= 0:
                     warning_msn = {
                         'type': 'warning_msn',
                         'msn': 'Advertencia, la cantidad de tarros de pintura debe ser un valor mayor a 0'
                     }
-                elif not name.isalpha():
+                elif not name.replace(" ", "").isalpha():
                     warning_msn = {
                         'type': 'warning_msn',
-                        'msn': 'Advertencia, el name debe incluir solo letras'
+                        'msn': 'Advertencia, el nombre debe incluir solo letras'
                     }
                 else:
                     raw_total = raw_total_pay(quantity_cans)
