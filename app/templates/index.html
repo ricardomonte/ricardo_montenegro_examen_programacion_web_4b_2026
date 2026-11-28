@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+    <div class="parent">
+        <div class="card">
+            <div class="container">
+                <a href="{{url_for('handle_buttons', opcion=1)}}">
+                    <button class="btn btn-eje1" type="button" value="ejercicio_1">EJERCICIO 1</button>
+                </a>
+                <a href="{{url_for('handle_buttons')}}">
+                    <button class="btn btn-eje2" type="button" value="ejercicio_2">EJERCICIO 2</button>
+                </a>
+            </div>       
+        </div>
+    </div>
+{%  endblock %}

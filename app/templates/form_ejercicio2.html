@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block content %}
+    <div class="parent parent-form">
+        <div class="card card-form">
+            <div>
+                <h2>Inicio de sesion</h2>
+            </div>
+            <form class="container form-container" action="{{action_url}}" method="post">
+                {% for field in fields %}
+                    <div class="form-field">
+                        <label for="{{field.name}}">
+                            {{field.label}}
+                        </label>
+                        <input class="input-field" type="{{field.type}}" name="{{field.name}}" id="{{field.name}}" value="{{ form_data.get(field.name, '') }}" required>
+                    </div>
+                {% endfor %}
+                <button class="btn btn-form" type="submit"> Verificar </button>             
+            </form>
+
+            {% if result is not none %}
+                <div class="container-result">
+                    <p>{{result.message}}</p>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+    <div class="container container-back-btn">
+        <a href="{{url_for('index')}}">
+            <button class="btn btn-back" type="button">VOLVER AL INICIO</button>
+        </a>
+    </div> 
+{% endblock %}

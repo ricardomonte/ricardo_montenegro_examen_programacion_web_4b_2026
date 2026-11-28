@@ -1,0 +1,73 @@
+body {
+	margin: 0;
+}
+
+h2 {
+    margin-top:50px;
+    margin-bottom: 0;
+}
+
+.parent {
+	display: grid;
+	place-items: center;
+	height: 100vh;
+}
+
+.card {
+	max-width: fit-content;
+    display: flex;
+    flex-direction: column;
+	justify-content: center;
+	align-items: center;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+}
+
+.container {
+	flex: 1;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	padding: 50px 50px;
+	gap: 20px;
+}
+
+.btn {
+	border: none;
+	color: white;
+	padding: 28px 28px;
+	border-radius: 8px;
+    background-color: #007bff;
+}
+
+.btn-eje1 {
+	background-color: purple;
+}
+
+.btn-eje2 {
+	background-color: green;
+}
+
+.message {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	width: 100vw;
+}
+
+.error_msn {
+  background: red;
+}
+
+.warning_msn {
+  background: yellow;
+}
+
+.btn-back {
+    padding: 10px 20px;
+}

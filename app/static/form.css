@@ -1,0 +1,50 @@
+.parent-form {
+    grid-template-rows: 100px;
+    align-items: flex-start;
+    height: 90vh;
+}
+
+.form-container {
+    width: 90%;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 16px;
+}
+
+.form-field {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+.input-field {
+    width: 100%;
+}
+
+.card-form {
+    align-items: center;
+    width: 60vw;
+    max-width: none;
+}
+
+.btn-form {
+    width: auto;
+    padding: 10px 20px; 
+}
+
+.container-back-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}
+
+.container-result {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
